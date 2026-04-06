@@ -1,0 +1,46 @@
+{
+  "name": "flowhub-backend",
+  "version": "1.0.0",
+  "description": "Backend API for FlowHub SaaS application",
+  "author": "TH3AN",
+  "license": "MIT",
+  "copyright": "© 2026 TH3AN. All rights reserved.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo 'Backend build complete - ready for production'",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prod": "NODE_ENV=production node index.js"
+  },
+  "keywords": ["flowhub", "ai", "saas", "task-management", "productivity"],
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "joi": "^17.11.0",
+    "dotenv": "^16.3.1",
+    "socket.io": "^4.7.4",
+    "openai": "^4.20.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "@types/jest": "^29.5.8"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "**/*.js",
+      "!node_modules/**",
+      "!coverage/**"
+    ]
+  }
+}
